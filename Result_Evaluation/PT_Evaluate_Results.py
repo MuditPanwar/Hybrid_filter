@@ -12,7 +12,7 @@ original_root = Path(f"Noise_Model/Images/PT/PT/{class_name}")
 
 # Root folders that contain 5%, 10%, 15%, ...
 noisy_root = Path("Noise_Model/INPUT_PT")
-filtered_root = Path("Noise_Model/OUTPUT_PT")
+filtered_root = Path("/Users/muditpanwar/PycharmProjects/archive/Hybrid_filter/Enhanced_Images")
 
 # Output folder
 base_output_dir = Path("combined result comparison")
